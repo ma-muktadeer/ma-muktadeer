@@ -35,6 +35,7 @@ STACK    = Java | Spring Boot | Angular | Flutter
 DOMAIN   = E-commerce | Education | Job Platform
 SERVICES = Freelance | E-commerce | School Systems | Web & Mobile
 FOCUS    = Performance | SEO | Clean Architecture | EN/BN UX
+LIBRARIES = @ithouse-bd/ngx-table | @ithouse-bd/ngx-dropdown
 ```
 
 ## ☕ Core Stack — Java & Spring Boot Full Stack Development
@@ -42,7 +43,7 @@ FOCUS    = Performance | SEO | Clean Architecture | EN/BN UX
 | Layer | Technologies | What I build with it |
 |---|---|---|
 | **Backend** | **Java, Spring Boot**, Spring Security, JPA/Hibernate, REST APIs, Flyway | Secure, scalable APIs, authentication, payments, notifications, reporting |
-| **Frontend** | Angular, TypeScript, RxJS, Angular SSR, HTML5, CSS3 | Fast, accessible, SEO-friendly web apps with EN/Bangla i18n |
+| **Frontend** | Angular, TypeScript, RxJS, Angular SSR, HTML5, CSS3, published Angular libraries on npm | Fast, accessible, SEO-friendly web apps with EN/Bangla i18n |
 | **Mobile** | Flutter, Dart | Cross-platform Android/iOS apps |
 | **Database** | PostgreSQL, Microsoft SQL Server, Oracle | Relational design, optimized queries, migrations |
 | **Real-time & Reports** | WebSocket, Firebase Cloud Messaging, JasperReports | Live notifications, push, dynamic PDF progress reports |
@@ -81,6 +82,7 @@ FOCUS    = Performance | SEO | Clean Architecture | EN/BN UX
 | 📱 **Mobile App Development** | Cross-platform apps with Bangla/English support — Flutter |
 | ⚡ **Performance & SEO Optimization** | Angular SSR, meta/Open Graph, sitemap/robots, Lighthouse speed & SEO fixes |
 | 🔧 **Maintenance & Feature Development** | Bug fixes, new features, database/report optimization for existing systems |
+| 📦 **Angular Library & Component Development** | Reusable, published-quality Angular components and libraries — tables, dropdowns, cascaders, admin UI |
 
 <div align="center">
 
@@ -131,6 +133,34 @@ Students, dynamic result reports, homework and notifications for school operatio
   </tr>
 </table>
 
+## 📦 Open Source & Published Angular Libraries
+
+Creator of Angular libraries published on npm under my organization [ithouse-bd](https://github.com/ithouse-bd) — reusable UI components built for production admin and e-commerce applications. As an Angular library author, I publish each npm package with typed APIs, standalone components, signals, and light/dark theming (Angular 20+, MIT).
+
+### [@ithouse-bd/ngx-table](https://www.npmjs.com/package/@ithouse-bd/ngx-table) — Angular table component
+
+[![@ithouse-bd/ngx-table npm package version](https://img.shields.io/npm/v/@ithouse-bd/ngx-table?style=for-the-badge&logo=npm&logoColor=white&color=0B1F3A)](https://www.npmjs.com/package/@ithouse-bd/ngx-table) [![@ithouse-bd/ngx-table npm package downloads](https://img.shields.io/npm/dm/@ithouse-bd/ngx-table?style=for-the-badge&logo=npm&logoColor=white&color=14B8A6)](https://www.npmjs.com/package/@ithouse-bd/ngx-table)
+
+A generic, fully themeable data table for Angular — bring your own row type and column configuration. Sorting, global search, per-column filters, pagination, row selection, row actions, custom templates, CSV & Excel export, and client-side or API-driven (server) data.
+
+```bash
+npm install @ithouse-bd/ngx-table
+```
+
+[npm package](https://www.npmjs.com/package/@ithouse-bd/ngx-table) • [Repository](https://github.com/ithouse-bd/angular-libs) • [Documentation](https://github.com/ithouse-bd/angular-libs/tree/main/libs/ngx-table#readme)
+
+### [@ithouse-bd/ngx-dropdown](https://www.npmjs.com/package/@ithouse-bd/ngx-dropdown) — Angular dropdown cascader
+
+[![@ithouse-bd/ngx-dropdown npm package version](https://img.shields.io/npm/v/@ithouse-bd/ngx-dropdown?style=for-the-badge&logo=npm&logoColor=white&color=0B1F3A)](https://www.npmjs.com/package/@ithouse-bd/ngx-dropdown) [![@ithouse-bd/ngx-dropdown npm package downloads](https://img.shields.io/npm/dm/@ithouse-bd/ngx-dropdown?style=for-the-badge&logo=npm&logoColor=white&color=14B8A6)](https://www.npmjs.com/package/@ithouse-bd/ngx-dropdown)
+
+A modern, dependency-free dropdown / select component for Angular with multi-select, search, grouping, pagination, infinite scroll, a cascading (dependent) select for hierarchical data, full keyboard support and light/dark theming. This Angular dropdown cascader is used in production for Bangladesh address cascader (Division → District → Thana → Union/City Corporation) selection.
+
+```bash
+npm install @ithouse-bd/ngx-dropdown
+```
+
+[npm package](https://www.npmjs.com/package/@ithouse-bd/ngx-dropdown) • [Repository](https://github.com/ithouse-bd/angular-libs) • [Documentation](https://github.com/ithouse-bd/angular-libs/tree/main/libs/ngx-dropdown#readme)
+
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -166,6 +196,7 @@ focus:
 <a href="https://muktadeercv.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1F3A?style=for-the-badge&logo=vercel&logoColor=2DD4BF" alt="Portfolio — Java Spring Boot Angular Flutter developer" /></a>
 <a href="mailto:muktadeer.ma@gmail.com"><img src="https://img.shields.io/badge/muktadeer.ma%40gmail.com-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email for freelance software services" /></a>
 <a href="https://shop.stackghor.com/"><img src="https://img.shields.io/badge/StackGhor%20Shop-Live-F97316?style=for-the-badge" alt="StackGhor Shop live e-commerce" /></a>
+<a href="https://www.npmjs.com/package/@ithouse-bd/ngx-table"><img src="https://img.shields.io/badge/npm-Angular%20Libraries-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="Published Angular libraries on npm by M A MUKTADEER — Angular table component and Angular dropdown cascader" /></a>
 
 📍 Dhaka, Bangladesh — Java • Spring Boot • Angular • Flutter
 

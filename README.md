@@ -24,7 +24,7 @@
 
 ## `> whoami`
 
-Assalamu Alaikum 👋 — I'm a **Senior Full Stack Developer in Dhaka, Bangladesh**. As a **Java Spring Boot developer**, **Angular developer**, and **Flutter developer**, I build production e-commerce development projects, school management system software, and job platforms — and I offer freelance software services for businesses and institutions. I focus on clean architecture, performance, SEO, and polished English/Bangla user experience.
+Assalamu Alaikum 👋 — I'm a **Senior Full Stack Developer in Dhaka, Bangladesh**. As a **Java Spring Boot developer**, **Angular developer**, and **Flutter developer**, I build production e-commerce platforms, school management systems, and job-platform features — and I offer freelance software services for businesses and institutions. I focus on clean architecture, performance, SEO, and polished English/Bangla user experience.
 
 ```bash
 $ cat .profile
